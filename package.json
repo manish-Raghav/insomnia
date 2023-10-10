@@ -23,7 +23,7 @@
     "packages/insomnia-smoke-test"
   ],
   "scripts": {
-    "dev": "npm start --workspace=packages/insomnia",
+    "dev": "node init && npm start --workspace=packages/insomnia",
     "lint": "npm run lint --workspaces --if-present",
     "type-check": "npm run type-check --workspaces --if-present",
     "test": "npm run test --workspaces --if-present",
